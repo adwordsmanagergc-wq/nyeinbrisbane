@@ -65,8 +65,8 @@
       "budget"
     ],
     "price_from": 215,
-    "price_text": "Early $215pp (kids menu $60) · main sitting $330pp",
-    "time": "Early 5:00pm – 6:15pm · main sitting from 8:00pm",
+    "price_text": "Early sitting $215pp (children's menu $60) · main sitting $330pp",
+    "time": "Early sitting 5:00pm – 6:15pm (two hours) · main sitting from 8:00pm",
     "includes": [
       "Glass of Champagne on arrival",
       "Three-course menu (early) or four-course menu (main)",
@@ -75,7 +75,7 @@
     ],
     "fireworks": "Both early & midnight",
     "age": "All ages (early)",
-    "url": "https://ottoristorante.com.au/brisbane/new-years-eve",
+    "url": "https://www.brisbane.ottoristorante.com.au/experiences/otto-brisbane-new-years-eve",
     "featured": true,
     "blurb": "Refined Italian on the South Bank riverfront, with a family-friendly early sitting and a long four-course dinner that rolls towards midnight."
   },
@@ -115,18 +115,18 @@
       "party",
       "river"
     ],
-    "price_from": 265,
-    "price_text": "$265pp · VIP tables $350pp (2025 prices, TBC)",
-    "time": "7:30pm – 11:00pm, then party into the new year",
+    "price_from": 245,
+    "price_text": "NYE at Mr P's $245pp · VIP absolute riverfront table $350pp",
+    "time": "From 7:30pm (3.5-hour package)",
     "includes": [
-      "3.5-hour premium beverage package with Veuve Clicquot",
-      "Roving canapés and oyster station",
-      "DJs",
-      "VIP add-ons: Louis Roederer, caviar and vodka"
+      "3.5-hour beverage package (Chandon sparkling, house wines, spirits, beers, spritzes)",
+      "Roaming canapés and savoury bites",
+      "Brisbane DJs",
+      "VIP: reserved riverfront table, dedicated attendant, Louis Roederer Champagne and elevated canapés"
     ],
     "fireworks": "Both early & midnight",
     "age": "18+",
-    "url": "https://howardsmithwharves.com/new-years-eve/",
+    "url": "https://www.mrpercivals.com.au/new-years-eve",
     "featured": true,
     "blurb": "The over-water bar under the Story Bridge, where the fireworks go off right in front of you. One of Brisbane's most sought-after NYE tickets."
   },
@@ -194,8 +194,8 @@
       "river",
       "budget"
     ],
-    "price_from": 199,
-    "price_text": "$199pp",
+    "price_from": 169,
+    "price_text": "From $169pp",
     "time": "Early tour from 7:00pm · midnight tour from 11:00pm",
     "includes": [
       "Guided kayak tour to a fireworks viewing spot on the river",
@@ -220,8 +220,8 @@
       "river"
     ],
     "price_from": 0,
-    "price_text": "Free, no ticket needed",
-    "time": "Early fireworks and midnight fireworks (7:45pm & midnight in 2025)",
+    "price_text": "Free, no booking needed",
+    "time": "Family show 7:45pm · signature show at midnight",
     "includes": [
       "Free entry to the parklands",
       "Early and midnight fireworks over the Brisbane River",
@@ -230,7 +230,7 @@
     ],
     "fireworks": "Both early & midnight",
     "age": "All ages",
-    "url": "https://www.visitsouthbank.com.au/events/lord-mayors-new-years-eve-fireworks",
+    "url": "https://www.brisbane.qld.gov.au/events/the-lord-mayor-s-new-year-s-eve-fireworks/214973812",
     "featured": false,
     "blurb": "Brisbane's official free New Year's Eve celebration. South Bank is an alcohol-free site on the day, with bag checks and a list of banned items."
   },
@@ -247,9 +247,9 @@
       "family",
       "budget"
     ],
-    "price_from": 128,
-    "price_text": "NYE at Dusk $128pp · Into the Night $228–$248pp (2025 prices, TBC)",
-    "time": "Dusk 5:00pm – 8:00pm · Into the Night 8:30pm – late",
+    "price_from": 148,
+    "price_text": "NYE at Dusk $148pp · Into the Night $228pp indoor / $248pp outdoor deck",
+    "time": "Dusk bookings from 5:00pm · Into the Night bookings from 8:30pm",
     "includes": [
       "Elevated Cantonese banquet",
       "Champagne on arrival (outdoor late sitting)",
@@ -264,7 +264,7 @@
   },
   {
     "slug": "ciao-papi-nye-howard-smith-wharves",
-    "name": "Ciao Papi NYE",
+    "name": "CIAO NYE at Howard Smith Wharves",
     "venue": "Ciao Papi, Howard Smith Wharves",
     "suburb": "Brisbane City",
     "area": "Howard Smith Wharves",
@@ -275,7 +275,7 @@
       "budget"
     ],
     "price_from": 99,
-    "price_text": "Sunset $99pp (under 12 $50) · late night $269pp (2025 prices, TBC)",
+    "price_text": "Sunset seating $99pp (kids $50) · late night from $169pp",
     "time": "Sunset 5:00pm – 8:00pm · late night 8:30pm – late",
     "includes": [
       "Share-style Italian menu",
@@ -284,7 +284,7 @@
     ],
     "fireworks": "Both early & midnight",
     "age": "All ages (early) · late 18+",
-    "url": "https://howardsmithwharves.com/new-years-eve/",
+    "url": "https://howardsmithwharves.com/eat-drink/ciao/",
     "featured": false,
     "blurb": "Family-friendly Italian by the river for the early fireworks, then an all-inclusive adults-only sitting for midnight."
   },
@@ -299,18 +299,18 @@
       "river",
       "budget"
     ],
-    "price_from": 170,
-    "price_text": "$170pp (2025 price, TBC); walk-ins on the lawns",
-    "time": "Early 5:00pm – 8:00pm · main 8:30pm – late",
+    "price_from": 169,
+    "price_text": "Early seating 5–8pm $169 · late seating 9pm–midnight $199; lawns walk-in only",
+    "time": "Early 5:00pm – 8:00pm · late 9:00pm – midnight",
     "includes": [
-      "Set menu (oysters, wagyu, roast chicken)",
-      "Three-hour beverage package",
-      "Indoor brewery restaurant seating",
-      "Walk-in spaces on the lawns"
+      "Share-style banquet of elevated pub classics",
+      "3-hour beverage package",
+      "DJs on the brew deck",
+      "Inside the brewery or outside on the river deck"
     ],
     "fireworks": "Both early & midnight",
     "age": "All ages (check with venue)",
-    "url": "https://howardsmithwharves.com/new-years-eve/",
+    "url": "https://felonsbrewingco.com.au/blogs/whats-on/nye-at-felons-brisbane-2026",
     "featured": false,
     "blurb": "The brewery at the heart of Howard Smith Wharves, with a set menu and drinks package, plus walk-in lawn space if you don't book."
   },
@@ -325,18 +325,18 @@
       "river",
       "budget"
     ],
-    "price_from": 165,
-    "price_text": "$165pp (2025 price, TBC)",
-    "time": "Early 5:00pm – 8:00pm · main 8:30pm – late",
+    "price_from": 169,
+    "price_text": "Early seating 5–8pm $169pp · late seating 9pm–midnight $199pp",
+    "time": "Early 5:00pm – 8:00pm · late 9:00pm – midnight, DJs past midnight",
     "includes": [
-      "Thai-inspired multi-course feast",
-      "Three-hour premium beverage package",
-      "Outdoor riverfront seating",
-      "Walk-in spaces available"
+      "Riverdeck seating with fireworks views",
+      "Multi-course SE Asian/Thai-inspired share feast",
+      "3-hour beverage package",
+      "DJs and disco inside after the fireworks"
     ],
     "fireworks": "Both early & midnight",
     "age": "All ages (check with venue)",
-    "url": "https://howardsmithwharves.com/new-years-eve/",
+    "url": "https://felonsbrewingco.com.au/blogs/whats-on/nye-at-felons-barrel-hall-2026",
     "featured": false,
     "blurb": "A Thai feast with front-row riverfront seating at Howard Smith Wharves, one of the closest spots to the fireworks."
   },
@@ -353,8 +353,8 @@
       "budget"
     ],
     "price_from": 150,
-    "price_text": "Sunset $150pp · midnight $280pp · premium outdoor $350pp (2025 prices, TBC)",
-    "time": "Sunset 5:00pm – 8:00pm · midnight sessions from 8:30pm",
+    "price_text": "Lunch banquets from $90pp · Sunset $150pp · Midnight $280pp · Premium Midnight Outside $350pp",
+    "time": "Lunch 12pm – 5pm · Sunset 5pm – 8pm · Midnight 9pm – late · Premium outside 8:30pm – late",
     "includes": [
       "Welcome cocktail",
       "Greek share banquet",
@@ -363,7 +363,7 @@
     ],
     "fireworks": "Both early & midnight",
     "age": "Check with venue",
-    "url": "https://www.greca.com.au/",
+    "url": "https://www.orkhestra.com.au/whats-on/new-years-eve-at-greca",
     "featured": false,
     "blurb": "A much-loved Greek restaurant under the Story Bridge, with three NYE sessions from sunset to midnight."
   },
@@ -380,8 +380,8 @@
       "budget"
     ],
     "price_from": 150,
-    "price_text": "Sunset $150pp · midnight $280pp · premium outdoor $350pp (2025 prices, TBC)",
-    "time": "Lunch, sunset (5:00pm) and midnight sessions",
+    "price_text": "Lunch banquets from $85pp · Sunset Sushi Sessions $150pp · Midnight $280pp · Premium Midnight Outside $350pp",
+    "time": "Lunch 12pm – 6pm · Sunset 6pm – 8pm · Midnight 9pm – late · Premium outside 8:30pm – late",
     "includes": [
       "Welcome cocktail",
       "Japanese banquet (wagyu, sashimi, grilled prawns)",
@@ -390,7 +390,7 @@
     ],
     "fireworks": "Both early & midnight",
     "age": "Check with venue",
-    "url": "https://www.yokodining.com.au/new-years-eve",
+    "url": "https://www.orkhestra.com.au/whats-on/new-years-eve-at-yoko",
     "featured": false,
     "blurb": "Japanese dining on the Howard Smith Wharves riverfront with sunset and midnight banquets and a premium outdoor option."
   },
@@ -405,17 +405,17 @@
       "river",
       "budget"
     ],
-    "price_from": 184,
-    "price_text": "From about $184pp (2025 price, TBC); Sky Deck for groups of 30+",
-    "time": "From 8:00pm (four-hour package)",
+    "price_from": 195,
+    "price_text": "GA first release $195 · second release $209 · VIP Sky Deck $299",
+    "time": "Doors 4:00pm · packages 8:00pm – midnight · DJ until 2:00am",
     "includes": [
-      "Four-hour premium food and beverage package",
-      "Live cooking stations",
-      "Roaming gourmet canapés",
-      "Live music, DJs and roaming entertainment"
+      "Food and beverage package 8pm – midnight",
+      "Roaming canapés and food stations",
+      "Live band 8–10pm, DJ 10pm – 2am",
+      "VIP: Sky Deck access, premium spirits and wines from a dedicated bar"
     ],
     "fireworks": "Both early & midnight",
-    "age": "Check with venue",
+    "age": "18+",
     "url": "https://riverlandbrisbane.com.au/new-years-eve/",
     "featured": false,
     "blurb": "A big riverside bar party on the Eagle Street waterfront with a four-hour package and fireworks over the river."
@@ -433,17 +433,15 @@
       "budget"
     ],
     "price_from": 239,
-    "price_text": "Cocktail party $239pp · tasting menu $279pp (2025 prices, TBC)",
-    "time": "Evening until after midnight",
+    "price_text": "Cocktail party $239pp · 5-course dining $289pp",
+    "time": "From 8:00pm until after midnight",
     "includes": [
-      "Five-hour beverage package (cocktail party)",
-      "Gourmet canapés and seafood",
-      "Live music and DJs",
-      "Five-course tasting menu with 4.5-hour deluxe beverages (downstairs)"
+      "Cocktail party: 5-hour beverage package, food stations and canapés, live music and DJs",
+      "Dining: five-course tasting menu with 4.5-hour deluxe beverage package"
     ],
     "fireworks": "Both early & midnight",
     "age": "18+",
-    "url": "https://blackbirdbrisbane.com.au/",
+    "url": "https://www.blackbirdbrisbane.com.au/new-years-eve",
     "featured": false,
     "blurb": "Riverside Centre steakhouse with two ways to see in the new year: a long cocktail party or a five-course tasting menu."
   },
@@ -459,18 +457,18 @@
       "river",
       "budget"
     ],
-    "price_from": 89,
-    "price_text": "Dining from $89pp; garden party packages (2025 prices, TBC)",
-    "time": "Evening until late",
+    "price_from": 139,
+    "price_text": "Restaurant set menu $139pp (window/balcony $149pp) · Gardens early bird $219 / GA $229",
+    "time": "DJ from 7pm · Gardens package 8pm – midnight (doors 5pm)",
     "includes": [
-      "Restaurant dining or garden party option",
-      "Levantine-inspired bites",
-      "DJs, saxophonist and fire performers",
-      "Five-hour drinks package (garden party)"
+      "Restaurant: premium set menu, window/balcony fireworks-view tables",
+      "Gardens: 4-hour food and beverage package, BBQ, oyster and prawn station, canapés",
+      "DJ from 7pm",
+      "Early fireworks 7:45pm, drone shows 9pm and 11pm, midnight fireworks"
     ],
     "fireworks": "Both early & midnight",
-    "age": "Check with venue",
-    "url": "https://babylonbrisbane.com.au/",
+    "age": "Restaurant all ages · Gardens 18+",
+    "url": "https://babylonbrisbane.com.au/new-years-eve/",
     "featured": false,
     "blurb": "Levantine share plates and a garden party on the river at Eagle Street, one of the better-value riverside options."
   },
@@ -512,17 +510,17 @@
       "river"
     ],
     "price_from": 299,
-    "price_text": "$299pp (2025 price, TBC)",
-    "time": "Evening until after midnight",
+    "price_text": "See booking page ($299pp in 2025; 2026 price not published on listing)",
+    "time": "9:00pm – midnight",
     "includes": [
-      "Four-hour food and beverage package",
-      "Moët & Chandon and signature cocktails",
-      "Roving canapés",
-      "Guest DJ and live entertainment"
+      "3-hour premium beverage package (cocktails, wine, beer)",
+      "Champagne at midnight",
+      "Substantial roaming canapés",
+      "Live DJs and fireworks views"
     ],
     "fireworks": "Both early & midnight",
-    "age": "Check with venue",
-    "url": "https://visit.brisbane.qld.au/whats-on/inner-city/festivals-and-celebrations/new-years-eve-at-w-brisbane-a-vibrant-celebration-4f75",
+    "age": "18+",
+    "url": "https://www.sevenrooms.com/experiences/wetdeckbnewh/new-years-eve-at-wet-deck-5903240359428096",
     "featured": false,
     "blurb": "A poolside deck party at W Brisbane on North Quay, looking over the river towards South Bank and Queen's Wharf."
   },
@@ -567,7 +565,7 @@
     ],
     "price_from": 135,
     "price_text": "$135–$169pp set menus (2025 prices, TBC)",
-    "time": "Multiple sittings",
+    "time": "Seating 1 5:00pm – 7:00pm · Seating 2 from 8:00pm",
     "includes": [
       "Three-course Italian set menu",
       "River views from Brisbane Quarter",
@@ -575,7 +573,7 @@
     ],
     "fireworks": "River views (check sitting)",
     "age": "Check with venue",
-    "url": "https://www.persone.com.au/",
+    "url": "https://persone.com.au/whats-on/",
     "featured": false,
     "blurb": "Italian dining with big river views at Brisbane Quarter on George Street, close to the Queen's Wharf fireworks."
   },
@@ -591,8 +589,8 @@
       "budget"
     ],
     "price_from": 128,
-    "price_text": "Adults $128pp · kids $88pp (2025 prices, TBC)",
-    "time": "Early and late seatings",
+    "price_text": "$128pp four-course Sichuan banquet",
+    "time": "Dusk dining from 5:30pm · The Countdown from 8:30pm",
     "includes": [
       "Four-course Sichuan banquet",
       "Traditional lion dance performance",
@@ -600,7 +598,7 @@
     ],
     "fireworks": "Check with venue",
     "age": "All ages",
-    "url": "https://www.donnachang.com.au/",
+    "url": "https://www.donnachang.com.au/new-years-eve",
     "featured": false,
     "blurb": "A glamorous Sichuan banquet on George Street in the CBD, with lion dancers and a kids price."
   },
@@ -669,17 +667,16 @@
       "budget"
     ],
     "price_from": 199,
-    "price_text": "Adults $199pp · 17 and under $99 (2025 prices, TBC)",
-    "time": "6:00pm or 9:30pm sitting",
+    "price_text": "Adults $199 · children 12 and under $99",
+    "time": "First sitting 6:00pm · second sitting 9:30pm",
     "includes": [
-      "Four-course seafood dinner",
-      "2.5-hour premium beverage package",
-      "Arrival cocktail or mocktail and canapés",
-      "Fireworks viewing from the riverfront"
+      "Chef's welcome canapés",
+      "Four-course Modern Australian menu",
+      "2.5-hour premium beverage package"
     ],
     "fireworks": "Both early & midnight",
     "age": "All ages",
-    "url": "https://riverquayfish.com.au/new-years-eve-2025/",
+    "url": "https://riverquayfish.com.au/new-years-eve-2026-brisbane/",
     "featured": false,
     "blurb": "Seafood on the South Bank riverfront with two sittings, a drinks package and half-price tickets for under-18s."
   },
@@ -718,14 +715,13 @@
       "vantage",
       "family"
     ],
-    "price_from": null,
-    "price_text": "TBA for 2026",
-    "time": "Early fireworks climb and midnight climb",
+    "price_from": 175,
+    "price_text": "7:45pm or midnight fireworks climb $350 adults / $175 kids under 17 · Midnight Toast at the Top $400pp",
+    "time": "7:45pm fireworks climb · midnight fireworks climb",
     "includes": [
-      "Guided climb of the Story Bridge",
-      "Silent disco on the bridge",
-      "Professional photos",
-      "A drink after the climb"
+      "Guided climb to the summit of the Story Bridge",
+      "Fireworks views from HSW to City Botanic Gardens",
+      "Midnight Toast option: glass of Veuve Champagne at the top"
     ],
     "fireworks": "Early or midnight (choose a climb)",
     "age": "Early family climb 6+ (in 2024)",
@@ -767,18 +763,18 @@
       "river",
       "budget"
     ],
-    "price_from": 159,
-    "price_text": "From $159pp early bird (2025 price); 2026 waitlist open",
-    "time": "From 7:30pm (2025)",
+    "price_from": 160,
+    "price_text": "GA $160pp + booking fee · 4 tickets for $480 group offer",
+    "time": "7:30pm – 12:30am",
     "includes": [
-      "Five-hour beverage package with spritz on arrival",
-      "Roaming canapés",
-      "DJ all night",
-      "Fire performers and LED selfie station"
+      "Welcome spritz",
+      "Five hours of free-flowing wine, sparkling and tap beer",
+      "Roaming canapés and late-night bites",
+      "DJ"
     ],
     "fireworks": "Distant city view",
-    "age": "18+ (check with venue)",
-    "url": "https://www.marymaes.com.au/whats-on/new-years-eve/",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-year-eve-31-dec-26-mary-maes-tickets-2004469775056",
     "featured": false,
     "blurb": "A relaxed riverside party at the Powerhouse in New Farm. The 2026 event is on its way; join the waitlist for first access."
   },
@@ -794,17 +790,17 @@
       "budget"
     ],
     "price_from": 189,
-    "price_text": "From $189pp (2025 price, TBC)",
-    "time": "Evening until late",
+    "price_text": "$189pp (1–7 guests) · $179pp (8+ guests)",
+    "time": "Package 8:00pm – 12:30am (doors 7pm – 5am)",
     "includes": [
-      "Access to four floors, including the rooftop",
-      "4.5-hour drinks package with Champagne",
-      "Canapés",
-      "Live DJ sets"
+      "4.5-hour premium beverage package",
+      "Roving canapés and signature bites",
+      "Mitch Dormer's Duelling Pianos plus DJs and live performers",
+      "Three levels incl. Valley Hops Rooftop"
     ],
     "fireworks": "Party focus",
     "age": "18+",
-    "url": "https://cloudland.tv/",
+    "url": "https://www.cloudland.tv/new-years-eve/",
     "featured": false,
     "blurb": "The Valley's spectacular multi-level venue, with a garden, lounge and rooftop all in one NYE ticket."
   },
@@ -818,18 +814,17 @@
       "party",
       "rooftop"
     ],
-    "price_from": 299,
-    "price_text": "$299pp (2025 price, TBC)",
-    "time": "From 8:00pm",
+    "price_from": null,
+    "price_text": "À la carte dining; bookings essential, walk-ins subject to capacity",
+    "time": "Evening until after midnight",
     "includes": [
-      "Four-hour premium drinks package",
-      "Peruvian-Japanese bites and yakitori stations",
-      "Canapés",
-      "DJs and dancers"
+      "À la carte Peruvian-Japanese dining",
+      "Electro-tropical house DJs",
+      "Midnight fireworks views from the rooftop"
     ],
     "fireworks": "Skyline views",
     "age": "18+",
-    "url": "https://sokobrisbane.com.au/",
+    "url": "https://sokobrisbane.com.au/new-years-eve-2026/",
     "featured": false,
     "blurb": "A lush jungle-themed rooftop in the Valley with Nikkei food stations and a four-hour drinks package."
   },
@@ -844,23 +839,23 @@
       "rooftop",
       "budget"
     ],
-    "price_from": 229,
-    "price_text": "$229pp (2025 price, TBC)",
-    "time": "Evening until after midnight",
+    "price_from": 239,
+    "price_text": "$239pp",
+    "time": "8:00pm – 1:00am",
     "includes": [
-      "Five-hour premium beverage package",
-      "Spanish-inspired food stations and canapés",
-      "Live entertainment"
+      "Five-hour beverage package (cocktails, premium spirits, wine, beer)",
+      "Food stations and gourmet canapés",
+      "Live music and DJs"
     ],
     "fireworks": "Skyline views",
     "age": "18+",
-    "url": "https://www.irisrooftop.com.au/",
+    "url": "https://www.irisrooftop.com.au/new-years-eve",
     "featured": false,
     "blurb": "A Mediterranean-style rooftop above the Valley, with a long drinks package and food stations through to midnight."
   },
   {
     "slug": "regatta-hotel-nye-toowong",
-    "name": "The Regatta: NYE Around the World",
+    "name": "Regatta Hotel: Town & Country NYE",
     "venue": "Regatta Hotel, Coronation Drive",
     "suburb": "Toowong",
     "area": "Inner West",
@@ -870,24 +865,23 @@
       "river",
       "budget"
     ],
-    "price_from": 40,
-    "price_text": "Packages from about $40 to $295pp (2025 prices, TBC)",
-    "time": "Evening until after midnight",
+    "price_from": 150,
+    "price_text": "GA package first release $150pp · Level 2 dining $295pp",
+    "time": "From 8:00pm · Whistle Dixie 8–11:30pm, DJ 11:30pm – 2am",
     "includes": [
-      "The Boatshed five-course dinner with premium drinks",
-      "Themed parties across three levels",
-      "Canapé and drinks packages",
-      "River views on Coronation Drive"
+      "4-hour beverage package and roaming canapés (GA)",
+      "Live bands and DJs",
+      "Level 2: four-course dinner with premium beverage package and balcony fireworks view"
     ],
     "fireworks": "Distant city view",
-    "age": "18+ (check each event)",
-    "url": "https://www.regattahotel.com.au/",
+    "age": "18+",
+    "url": "https://regattahotel.com.au/new-years-eve/",
     "featured": false,
     "blurb": "Brisbane's grand riverside pub runs several themed NYE parties and dinners under one roof, from cheap entry to a five-course dinner."
   },
   {
     "slug": "leftys-music-hall-nye",
-    "name": "Lefty's Music Hall: Bigger Than Texas NYE",
+    "name": "Lefty's Music Hall: Rock 'n' Roll NYE – The Final Encore",
     "venue": "Lefty's Music Hall, Caxton St",
     "suburb": "Paddington",
     "area": "Inner West",
@@ -895,17 +889,17 @@
       "party",
       "budget"
     ],
-    "price_from": 45,
-    "price_text": "About $45–$50 entry · food and drink packages from $127 (2025 prices, TBC)",
-    "time": "Evening until after midnight",
+    "price_from": 150,
+    "price_text": "First release $130 sold out · second release $150pp",
+    "time": "Doors 7:30pm · all-inclusive package 8pm – midnight",
     "includes": [
-      "Live country band",
-      "Line dancing",
-      "Optional food and beverage package"
+      "All-inclusive food and drink package 8pm – midnight",
+      "Mike Beale Band and Ramjet",
+      "Cocktail-style, 200 tickets only"
     ],
     "fireworks": "No direct view",
     "age": "18+",
-    "url": "https://leftysmusichall.com.au/",
+    "url": "https://leftysmusichall.com.au/new-years-eve/",
     "featured": false,
     "blurb": "A boot-scootin' honky-tonk party on Caxton Street. The cheapest fun night in town if you don't need a fireworks view."
   },
@@ -918,17 +912,17 @@
     "categories": [
       "dining"
     ],
-    "price_from": null,
-    "price_text": "À la carte (2024); 2026 details TBA",
-    "time": "Kitchen open late",
+    "price_from": 139,
+    "price_text": "Restaurant premium sit-down dinner $139pp · Skyline Terrace cocktail event $195pp",
+    "time": "Restaurant two-hour sittings 5pm – 10pm · Terrace 8pm – midnight",
     "includes": [
-      "À la carte menu",
-      "Bird's-eye view over the whole city",
-      "Next to the free Mt Coot-tha Lookout"
+      "Premium taste menu (restaurant)",
+      "Terrace: roaming canapés, food stations, 4-hour signature beverage package",
+      "Complimentary return bus to Milton station"
     ],
     "fireworks": "Distant city view",
     "age": "All ages",
-    "url": "https://www.summitbrisbane.com.au/",
+    "url": "https://summitbrisbane.com.au/whats-on/new-years-eve-2026",
     "featured": false,
     "blurb": "Dinner at the top of Mt Coot-tha with the whole city laid out below you, and the fireworks small but complete on the horizon."
   },
@@ -945,8 +939,8 @@
       "budget"
     ],
     "price_from": 125,
-    "price_text": "Adults $125pp · kids $65pp (2025 prices, TBC)",
-    "time": "5:30pm or 8:00pm sitting",
+    "price_text": "Adults $125pp · kids (2–12) $65pp",
+    "time": "Dusk dining 5:30pm · Countdown 8:00pm",
     "includes": [
       "Three-course Lebanese mezze banquet",
       "DJ and drummers",
@@ -954,7 +948,7 @@
     ],
     "fireworks": "No direct view",
     "age": "All ages",
-    "url": "https://brisbane.byblosbar.com.au/",
+    "url": "https://brisbane.byblosbar.com.au/new-years-eve",
     "featured": false,
     "blurb": "A lively Lebanese banquet on the river at Portside Wharf, with drummers, a DJ and a price for kids."
   },
@@ -995,7 +989,7 @@
       "budget"
     ],
     "price_from": 200,
-    "price_text": "$200 per adult (TBC for 2026)",
+    "price_text": "$200 per adult",
     "time": "Boarding 5:45pm, cruise 6:00pm – 9:30pm",
     "includes": [
       "Welcome drink",
@@ -1005,7 +999,7 @@
     ],
     "fireworks": "Early show",
     "age": "18+",
-    "url": "https://rivercitycruises.com.au/cruise/new-years-2025-cruise/",
+    "url": "https://rivercitycruises.com.au/cruise/new-years-2026-cruise/",
     "featured": false,
     "blurb": "An early-evening river cruise from South Bank that catches the early fireworks and has you back on land before 10pm."
   },
@@ -1021,8 +1015,8 @@
       "river"
     ],
     "price_from": null,
-    "price_text": "Tickets on sale; standard, VIP and reserved tables",
-    "time": "Evening into 1 January",
+    "price_text": "GA from about $190 incl. fees on Eventbrite · 10-person VIP booths from $3,000 + 10% service",
+    "time": "Arrive 8:15pm · boarding 8:30 – 9:00pm · disembark 12:30am",
     "includes": [
       "Access to all three levels of the vessel",
       "Welcome drink",
@@ -1030,9 +1024,279 @@
       "Sparkling wine toast at midnight"
     ],
     "fireworks": "Midnight",
-    "age": "Check with organiser",
-    "url": "https://www.eventbrite.com.au/e/new-years-eve-2026-oasis-brisbane-thursday-31st-december-2026-tickets-1995600392494",
+    "age": "18+",
+    "url": "https://oasiscruising.com.au/event/new-years-eve-2026-oasis-brisbane-thursday-31st-december-2026/",
     "featured": false,
     "blurb": "A three-level party boat leaving the City Botanic Gardens for the midnight fireworks on the Brisbane River. 2026 tickets are on sale."
+  },
+  {
+    "slug": "fellinis-trattoria-nye",
+    "name": "Fellini's Trattoria NYE",
+    "venue": "Fellini's Trattoria, Howard Smith Wharves",
+    "suburb": "Brisbane City",
+    "area": "Howard Smith Wharves",
+    "categories": [
+      "dining",
+      "river",
+      "family"
+    ],
+    "price_from": 99,
+    "price_text": "NYE at First Light $99pp (kids $50) · NYE Into the Night $150pp (optional 3-hour drinks $99pp)",
+    "time": "First light early sitting · Into the Night 8:30pm – midnight",
+    "includes": [
+      "3-course Italian set menu (early)",
+      "4-course NYE feast with Champagne on arrival (late)",
+      "Optional 3-hour beverage package",
+      "Giardino seating with fireworks views"
+    ],
+    "fireworks": "Both early & midnight",
+    "age": "All ages",
+    "url": "https://book.meandu.app/fellinis-trattoria?partySize=2&date=2026-12-31&time=21%3A00",
+    "featured": false,
+    "blurb": "A long Italian feast in Fellini's riverside giardino at Howard Smith Wharves, with an early family sitting and a four-course late sitting for the midnight fireworks."
+  },
+  {
+    "slug": "hotel-terminus-nye",
+    "name": "Hotel Terminus NYE: Vixen Room & Fox Rooftop",
+    "venue": "Hotel Terminus, 73 Melbourne St",
+    "suburb": "South Brisbane",
+    "area": "South Bank & South Brisbane",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 229,
+    "price_text": "$229pp; Public Bar and Bistro walk-ins à la carte",
+    "time": "8:00pm – 1:00am",
+    "includes": [
+      "5-hour beverage package (cocktails, spirits, wine, beer)",
+      "Substantial food stations and gourmet canapés",
+      "Live entertainment",
+      "Midnight countdown"
+    ],
+    "fireworks": "Skyline views",
+    "age": "18+",
+    "url": "https://www.hotelterminus.com.au/new-years-eve",
+    "featured": false,
+    "blurb": "A five-hour party across the newly restored Hotel Terminus's Vixen Room and Fox Rooftop in South Brisbane."
+  },
+  {
+    "slug": "the-lex-w-brisbane-nye",
+    "name": "New Year's Eve at The Lex, W Brisbane",
+    "venue": "The Lex, W Brisbane, Level 3, 81 North Quay",
+    "suburb": "Brisbane City",
+    "area": "CBD & Eagle Street",
+    "categories": [
+      "dining",
+      "fine-dining",
+      "river"
+    ],
+    "price_from": 199,
+    "price_text": "First seating from $199pp · second seating with 3-hour drinks (price on booking page)",
+    "time": "First seating from 5:00pm · second seating from 8:00pm",
+    "includes": [
+      "4-course menu",
+      "Glass of sparkling on arrival",
+      "3-hour beverage package (second seating)",
+      "Jazz trio led by Josh Linnett"
+    ],
+    "fireworks": "River views",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/thelexbnewh",
+    "featured": false,
+    "blurb": "A four-course New Year's Eve dinner with live jazz at The Lex inside W Brisbane, overlooking the river."
+  },
+  {
+    "slug": "brisvegas-stamford-plaza-nye",
+    "name": "BrisVegas New Year's Eve at Stamford Plaza",
+    "venue": "Stamford Plaza Brisbane, 39 Edward St",
+    "suburb": "Brisbane City",
+    "area": "CBD & Eagle Street",
+    "categories": [
+      "party",
+      "dining",
+      "river"
+    ],
+    "price_from": 299,
+    "price_text": "Adult $299",
+    "time": "From 7:00pm",
+    "includes": [
+      "International buffet with seafood, charcuterie and carvery",
+      "Beverage package",
+      "Vegas-style entertainment, showgirls, gaming tables and DJ",
+      "Midnight countdown"
+    ],
+    "fireworks": "River views",
+    "age": "Check with venue",
+    "url": "https://visit.brisbane.qld.au/whats-on/inner-city/festivals-and-celebrations/brisvegas-new-years-eve-2026-at-stamford-plaza-6d7c",
+    "featured": false,
+    "blurb": "A Las Vegas-themed New Year's Eve with buffet, drinks, showgirls and gaming tables at Stamford Plaza on the river."
+  },
+  {
+    "slug": "hibiscus-all-that-sparkles-nye",
+    "name": "All That Sparkles NYE Rooftop Party at Hibiscus",
+    "venue": "Hibiscus Bar & Terrace, Hyatt Regency Brisbane, 72 Queen St",
+    "suburb": "Brisbane City",
+    "area": "CBD & Eagle Street",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": null,
+    "price_text": "See booking page",
+    "time": "8:30pm – 1:30am",
+    "includes": [
+      "4-hour beverage package (beer, wine, spirits, cocktails)",
+      "Live DJ",
+      "Food stations",
+      "Substantial roaming canapés"
+    ],
+    "fireworks": "Skyline views",
+    "age": "Check with venue",
+    "url": "https://hibiscusbarandterrace.com/whats-on/all-that-sparkles-new-years-eve-rooftop-party",
+    "featured": false,
+    "blurb": "A sparkle-themed rooftop party at the Hyatt Regency's Hibiscus terrace in the heart of the CBD."
+  },
+  {
+    "slug": "terrace-emporium-south-bank-nye",
+    "name": "NYE at The Terrace, Emporium Hotel South Bank",
+    "venue": "The Terrace, Emporium Hotel South Bank",
+    "suburb": "South Brisbane",
+    "area": "South Bank & South Brisbane",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 349,
+    "price_text": "$349pp",
+    "time": "8:00pm – midnight",
+    "includes": [
+      "Gourmet grazing bar, canapés and late-night bites",
+      "4-hour premium beverage package with Perrier-Jouët Champagne",
+      "Live entertainment and DJ",
+      "Fireworks views"
+    ],
+    "fireworks": "Both early & midnight",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/nye-at-the-terrace-fragrdxc",
+    "featured": false,
+    "blurb": "An all-inclusive Champagne rooftop party at The Terrace, high above South Bank with sweeping views of the midnight fireworks."
+  },
+  {
+    "slug": "plough-inn-nye",
+    "name": "New Year's Eve at The Plough Inn",
+    "venue": "The Plough Inn, 29 Stanley St Plaza",
+    "suburb": "South Brisbane",
+    "area": "South Bank & South Brisbane",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on sale; see booking page",
+    "time": "Evening until after midnight, free afterparty",
+    "includes": [
+      "All-inclusive 4-hour food and beverage package",
+      "Mumm Champagne on arrival",
+      "Roving entertainment and live music",
+      "Free afterparty"
+    ],
+    "fireworks": "Nearby vantage points",
+    "age": "18+ (check with venue)",
+    "url": "https://www.ploughinn.com.au/whats-on/new-years-eve-at-the-plough",
+    "featured": false,
+    "blurb": "A four-hour food and drink package at South Bank's heritage Plough Inn, steps from the riverside fireworks."
+  },
+  {
+    "slug": "chattahoochee-joes-nye",
+    "name": "Chattahoochee Joe's Next Level NYE",
+    "venue": "Chattahoochee Joe's, 336 Brunswick St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 159,
+    "price_text": "From $159 + booking fee",
+    "time": "Package 6:00pm – 11:00pm · music until 3:00am",
+    "includes": [
+      "Food and beverage package 6–11pm (beer, wine, bubbles, Western-style snacks)",
+      "Live country music",
+      "Cowboy Karaoke",
+      "NYE photo booth and midnight countdown"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://chattahoocheejoes.com.au/next-level-nye/",
+    "featured": false,
+    "blurb": "A country-and-western New Year's Eve with live music, Cowboy Karaoke and a food and drinks package in the Valley."
+  },
+  {
+    "slug": "summa-house-nye-white-party",
+    "name": "Summa House NYE White Party",
+    "venue": "Summa House, 37 McLachlan St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 20,
+    "price_text": "Entry $20 · POW WOW $118pp · All-inclusive $229pp · private spaces from $1,500",
+    "time": "From 12:00pm · all-inclusive 9:00pm – 1:00am",
+    "includes": [
+      "DJs and full production",
+      "POW WOW: shared plates and 2-hour drinks",
+      "All-inclusive: finger food and 4-hour beverage package"
+    ],
+    "fireworks": "Party focus",
+    "age": "Check with venue",
+    "url": "https://www.summahouse.com.au/what-s-on/nye-white-party",
+    "featured": false,
+    "blurb": "An all-white day-into-night party at Summa House, from $20 entry up to all-inclusive packages."
+  },
+  {
+    "slug": "the-wickham-heroes-nye",
+    "name": "Heroes New Year's Eve at The Wickham",
+    "venue": "The Wickham, 308 Wickham St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 10,
+    "price_text": "From $10 + booking fee",
+    "time": "Evening until late",
+    "includes": [
+      "DJs Richie LeStrange and Luke La Beat",
+      "Drag shows",
+      "Hero-themed dress-up"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+ (check with venue)",
+    "url": "https://thewickham.com.au/events/new-years-eve-2/",
+    "featured": false,
+    "blurb": "DJs, drag and dress-up at The Wickham's superhero-themed New Year's Eve party in the Valley."
+  },
+  {
+    "slug": "the-203-nye",
+    "name": "New Year's Eve at The 203",
+    "venue": "The 203, 6 Marshall St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 200,
+    "price_text": "$200pp",
+    "time": "Sittings 5:00pm – 6:30pm or from 7:30pm",
+    "includes": [
+      "Set NYE menu (Wagyu Denver or Angus sirloin mains, tiramisu)",
+      "DJ all night"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/explore/the203/reservations/create/search?date=2026-12-31&party_size=2",
+    "featured": false,
+    "blurb": "A steak and Italian New Year's Eve dinner with a DJ at The 203 in Fortitude Valley."
   }
 ]
