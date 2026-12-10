@@ -1298,5 +1298,641 @@
     "url": "https://www.sevenrooms.com/explore/the203/reservations/create/search?date=2026-12-31&party_size=2",
     "featured": false,
     "blurb": "A steak and Italian New Year's Eve dinner with a DJ at The 203 in Fortitude Valley."
+  },
+  {
+    "slug": "eclipse-in-white-nye",
+    "name": "Eclipse in White New Year's Eve",
+    "venue": "Eclipse, 247 Brunswick St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 29,
+    "price_text": "Early bird entry $29 (9pm–11pm) · $59 (11pm–1am) · $69 (1am–5am) · Skylounge $150 · 2-hour bar packages from $99",
+    "time": "Doors 9:00pm · drinks until 5:00am",
+    "includes": [
+      "Headliner DJs",
+      "Roaming performers",
+      "$10,000 balloon drop with golden tickets",
+      "Optional 2-hour beverage packages"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://reservations.lunagroup.com.au/tix/eclipse-nye-2026",
+    "featured": false,
+    "blurb": "An all-white New Year's Eve club night at Eclipse on Brunswick Street, with entry priced by arrival time."
+  },
+  {
+    "slug": "sugar-rush-nye",
+    "name": "Sugar Rush NYE 2026",
+    "venue": "Sugar Nightclub, 12 McLachlan St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets listed from about $25 to $132 (check listing)",
+    "time": "Doors 9:00pm – 5:00am",
+    "includes": [
+      "Nightclub party",
+      "Midnight countdown"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+ (check with venue)",
+    "url": "https://allevents.in/fortitude-valley/sugar-new-years-eve-2026/2200030832604318",
+    "featured": false,
+    "blurb": "A late-night club party at Sugar Nightclub on McLachlan Street running until 5am."
+  },
+  {
+    "slug": "maya-countdown-party-nye",
+    "name": "The Countdown Party at MAYA",
+    "venue": "MAYA Mexican, 757 Ann St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party",
+      "dining",
+      "rooftop"
+    ],
+    "price_from": 250,
+    "price_text": "NYE cocktail party $250pp · VIP booth $300pp",
+    "time": "8:00pm – midnight",
+    "includes": [
+      "4-hour food and beverage package",
+      "Latin American canapés, tapas and desserts",
+      "Patron margaritas, prosecco, house spirits, beer and wine",
+      "VIP: private booth with personal host"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://www.eventbrite.com/e/new-years-eve-the-countdown-party-tickets-2004421613002",
+    "featured": false,
+    "blurb": "An all-inclusive four-hour food and drinks party at MAYA with a strictly black dress code."
+  },
+  {
+    "slug": "maya-rooftop-sunset-party-nye",
+    "name": "Rooftop Sunset Party at MAYA",
+    "venue": "MAYA Mexican, 757 Ann St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party",
+      "rooftop",
+      "dining"
+    ],
+    "price_from": 0,
+    "price_text": "Free general admission; table bookings recommended",
+    "time": "3:00pm – 7:00pm",
+    "includes": [
+      "Special New Year's Eve menu",
+      "Live DJs and performances",
+      "Group and booth bookings"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://maya-mexican.com.au/new-years-eve",
+    "featured": false,
+    "blurb": "A free afternoon rooftop session at MAYA with DJs and a New Year's Eve menu before the evening party."
+  },
+  {
+    "slug": "spice-precious-nye-candy-fantasy",
+    "name": "Precious NYE: Candy Fantasy Rave",
+    "venue": "Spice Nightlife, 351 Brunswick St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 30,
+    "price_text": "Entry before 10:30pm $30 · GA $40 · NYE + NYD VIP combo $60–$70 · 2-hour drinks add-on $69",
+    "time": "9:00pm – 5:00am",
+    "includes": [
+      "DJs until 5am",
+      "Optional 2-hour drinks package (9:30pm–11:30pm)",
+      "VIP combo includes NYD recovery pool party at The Beaumont"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://allevents.in/fortitude-valley/precious-nye-candy-fantasy-rave-party-till-5am/100002004471246457",
+    "featured": false,
+    "blurb": "A candy-themed rave at Spice Nightlife running from 9pm until 5am."
+  },
+  {
+    "slug": "prohibition-midnight-in-ibiza-nye",
+    "name": "Midnight in Ibiza at Prohibition",
+    "venue": "Prohibition Brisbane, 206 Wickham St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 25,
+    "price_text": "GA from $25 (first release) to about $54 · VIP all-inclusive drinks $54–$107 · VIP booth for 10 $2,000",
+    "time": "8:00pm – 5:00am",
+    "includes": [
+      "Four stages",
+      "VIP: all-inclusive spirits, mixers and beers",
+      "Booth: 3L premium vodka and bottle service for up to 10"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+ (check with venue)",
+    "url": "https://allevents.in/fortitude-valley/midnight-in-ibiza-new-years-eve-2026-prohibition/100002005524119629",
+    "featured": false,
+    "blurb": "An Ibiza-themed New Year's Eve across four stages at Prohibition, running until 5am."
+  },
+  {
+    "slug": "wonderland-bood-up-nye",
+    "name": "Boo'd Up NYE at Wonderland",
+    "venue": "Wonderland Brisbane, 633 Ann St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 30,
+    "price_text": "GA $30 early bird / $40 · VIP $85 · booths for 4 or 8 available",
+    "time": "Doors 9:00pm – 5:00am (VIP express entry from 8pm)",
+    "includes": [
+      "Main room and RnB room",
+      "VIP: express entry and 3-hour premium drinks with roaming finger food",
+      "Confetti cannons"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+ (check with venue)",
+    "url": "https://allevents.in/fortitude-valley/bood-up-nye-2027/100002003994150450",
+    "featured": false,
+    "blurb": "A New Year's Eve club night across Wonderland's main room and RnB room until 5am."
+  },
+  {
+    "slug": "sunnys-margate-rooftop-nye",
+    "name": "Sunny's NYE Rooftop Party",
+    "venue": "Sunny's Margate Beach, 1 McCulloch Ave",
+    "suburb": "Margate",
+    "area": "Northside & Bayside",
+    "categories": [
+      "party",
+      "rooftop",
+      "bayside"
+    ],
+    "price_from": 149,
+    "price_text": "$149pp",
+    "time": "8:00pm – midnight",
+    "includes": [
+      "4-hour drinks package",
+      "Roaming canapés",
+      "Live DJ until midnight"
+    ],
+    "fireworks": "Check with venue",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/sunnys-nye-rooftop-party-tickets-2003756814572",
+    "featured": false,
+    "blurb": "A four-hour rooftop drinks and canapé party overlooking Margate Beach on the Redcliffe peninsula."
+  },
+  {
+    "slug": "boundary-hotel-west-end-nye",
+    "name": "New Year's Eve at The Boundary Hotel",
+    "venue": "The Boundary Hotel",
+    "suburb": "West End",
+    "area": "South Bank & South Brisbane",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Check with venue",
+    "time": "Live music from 4:00pm",
+    "includes": [
+      "Live music",
+      "Lunch and dinner service"
+    ],
+    "fireworks": "Check with venue",
+    "age": "18+",
+    "url": "https://theboundary.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "The West End pub opens for lunch and dinner on New Year's Eve with live music from 4pm."
+  },
+  {
+    "slug": "hey-chica-havana-nights-nye",
+    "name": "Havana Nights at Hey Chica",
+    "venue": "Hey Chica!, Fortitude Valley",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 15,
+    "price_text": "GA $15 / $25 / $30 by release · Cuban Reserve package $150",
+    "time": "Open 11:00am – 5:00am · package 7:00pm – 11:00pm",
+    "includes": [
+      "Package: 4-hour standard beverage package and 8-piece canapés",
+      "DJ Sunoe with live bongos and trumpet"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+ (check with venue)",
+    "url": "https://tickets.avclive.com.au/outlet/event/59e33531-c073-43f2-be2f-081757e9f07c",
+    "featured": false,
+    "blurb": "A Cuban-themed New Year's Eve at Hey Chica with DJs, live bongos and trumpet, and an optional drinks and canapé package."
+  },
+  {
+    "slug": "pig-n-whistle-south-bank-nye",
+    "name": "New Year's Eve at Pig 'N' Whistle South Bank",
+    "venue": "Pig 'N' Whistle South Bank",
+    "suburb": "South Bank",
+    "area": "South Bank & South Brisbane",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 79,
+    "price_text": "Churchill Room 2-course set menu $79pp (+$60 bottle of Pirie)",
+    "time": "Live music from 4:30pm",
+    "includes": [
+      "Two-course set menu in the Churchill Room",
+      "Live music at the bar",
+      "Limited-edition B-52 shot (sold separately)"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/pignwhistlesouthbank/new-years-eve-5760343755440128",
+    "featured": false,
+    "blurb": "A two-course set menu in the pub's Churchill Room with live music at the bar."
+  },
+  {
+    "slug": "pig-n-whistle-brunswick-st-latin-nye",
+    "name": "New Year's Eve Latin Party at Pig 'N' Whistle Brunswick Street",
+    "venue": "Pig 'N' Whistle Brunswick Street",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 25,
+    "price_text": "Entry $25 before 9pm · $35 after 9pm (not ticketed)",
+    "time": "Evening until late",
+    "includes": [
+      "Salsa and bachata DJs on two floors",
+      "O.T & Elesia live after the countdown",
+      "All-white dress theme"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.pignwhistle.com.au/whats-on/brunswick-street-new-years-eve-2026",
+    "featured": false,
+    "blurb": "A salsa and bachata party across two floors with a live R&B set after the countdown; entry is at the door."
+  },
+  {
+    "slug": "retros-over-30s-daytime-nye",
+    "name": "90s & 00s Club Classics Over 30s NYE Special",
+    "venue": "Retro's, 321 Brunswick St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 40.8,
+    "price_text": "General admission $40.80",
+    "time": "3:00pm – 8:00pm · countdown at 7:00pm",
+    "includes": [
+      "90s and 00s club classics",
+      "Early countdown"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+ (over 30s event)",
+    "url": "https://tickets.avclive.com.au/Default.aspx?Event=252978",
+    "featured": false,
+    "blurb": "An afternoon over-30s dance party at Retro's with an early 7pm countdown."
+  },
+  {
+    "slug": "retros-one-last-dance-nye",
+    "name": "One Last Dance New Year's Eve Party at Retro's",
+    "venue": "Retro's, 321 Brunswick St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 12.25,
+    "price_text": "Early bird $12.25 · booth package for 10 $259.60",
+    "time": "From 7:00pm",
+    "includes": [
+      "Early bird: drink on arrival",
+      "Booth package: champagne tower, bottle of Moët, private booth for 10"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://tickets.avclive.com.au/Default.aspx?Event=253628",
+    "featured": false,
+    "blurb": "Retro's evening New Year's Eve party with booth packages for groups."
+  },
+  {
+    "slug": "club-sands-cleveland-nye",
+    "name": "Club Sands NYE Indoor Festival",
+    "venue": "Cleveland Sands Hotel, Bloomfield St & Middle St",
+    "suburb": "Cleveland",
+    "area": "Northside & Bayside",
+    "categories": [
+      "party",
+      "bayside"
+    ],
+    "price_from": 34.7,
+    "price_text": "First release $34.70 · Silver package $105.60 · Gold package $136.20 · 3-ticket bundle $81.10",
+    "time": "7:00pm – late",
+    "includes": [
+      "Headliner DJ Pink Panda",
+      "Midnight countdown with confetti",
+      "UV and laser show, circus performers",
+      "Packages: pizza platter and 2-hour drinks"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://tickets.avclive.com.au/Default.aspx?Event=253706",
+    "featured": false,
+    "blurb": "An indoor festival-style party at the Cleveland Sands Hotel with a headline DJ and midnight countdown."
+  },
+  {
+    "slug": "osbourne-hotel-naughties-nye",
+    "name": "Naughties NYE Countdown at the Osbourne Hotel",
+    "venue": "Osbourne Hotel, 766 Ann St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Guest list: free before 10pm, $20 after · door: free before 9pm, $30 after",
+    "time": "8:00pm – 3:00am",
+    "includes": [
+      "DJs until 3am",
+      "Roaming vodka sodas",
+      "Hennessy cocktail and slushie cart",
+      "Glitter station, sparkulars and confetti cannons"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/naughties-nye-countdown",
+    "featured": false,
+    "blurb": "A 2000s-themed pub party at the Osbourne Hotel with free guest-list entry before 10pm."
+  },
+  {
+    "slug": "sixteen-antlers-white-party-nye",
+    "name": "New Year's Eve White Party at Sixteen Antlers",
+    "venue": "Sixteen Antlers Rooftop Bar, Level 16, Pullman & Mercure King George Square",
+    "suburb": "Brisbane City",
+    "area": "CBD & Eagle Street",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 0,
+    "price_text": "Free RSVP; walk-ins subject to availability",
+    "time": "Rooftop from 2:00pm · DJ from 8:00pm to midnight",
+    "includes": [
+      "Priority entry and gift on arrival with RSVP",
+      "DJ from 8pm",
+      "Moët & Chandon drinks available to buy"
+    ],
+    "fireworks": "Possible glimpse of the fireworks from the rooftop",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-white-party-at-sixteen-antlers-tickets-2005740322297",
+    "featured": false,
+    "blurb": "A free-entry all-white rooftop party 16 floors above King George Square."
+  },
+  {
+    "slug": "wildlands-brisbane-nye",
+    "name": "Wildlands Brisbane NYE 2026",
+    "venue": "Brisbane Showgrounds",
+    "suburb": "Bowen Hills",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets via DICE",
+    "time": "Check with venue",
+    "includes": [
+      "Lineup includes John Summit, Overmono, Nia Archives, Hannah Laing, Funk Tribu, Ewan McVicar, KI/KI, WORSHIP"
+    ],
+    "fireworks": "Check with venue",
+    "age": "18+",
+    "url": "https://link.dice.fm/wildlands-brisbane-web",
+    "featured": false,
+    "blurb": "A New Year's Eve electronic music festival at the Brisbane Showgrounds."
+  },
+  {
+    "slug": "nyemo-heaven-and-hell-nye",
+    "name": "NYEmo Heaven & Hell Emo Night",
+    "venue": "The Brightside, 27 Warner St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 10,
+    "price_text": "$10 limited · GA $20 · final release $25",
+    "time": "8:00pm – about 3:00am",
+    "includes": [
+      "Emo and pop-punk night",
+      "Themed drinks",
+      "Dress-up competition and giveaways",
+      "Midnight countdown"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://allevents.in/fortitude-valley/nyemo-heaven-and-hell-2027-new-years-eve-nye-emo-night-brisbane/100001998456402898",
+    "featured": false,
+    "blurb": "An angels-and-demons themed emo night at The Brightside with a midnight countdown."
+  },
+  {
+    "slug": "1334-goth-nye-pfr-lounge",
+    "name": "1334: New Years Eve Party 2026",
+    "venue": "P.F.R Lounge, 693 Ann St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 13.34,
+    "price_text": "Early bird $13.34 · general entry $20.27",
+    "time": "9:00pm – 2:00am",
+    "includes": [
+      "DJs Ligeia and Solemn Martyr on vinyl",
+      "Two special guest DJs"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://allevents.in/fortitude-valley/1334-new-years-eve-party-2026/100002005516192920",
+    "featured": false,
+    "blurb": "A goth and darkwave New Year's Eve night run by Brisbane goth collective 1334."
+  },
+  {
+    "slug": "redcliffe-leagues-kids-superhero-disco-nye",
+    "name": "NYE Kids Superhero Disco",
+    "venue": "Redcliffe Leagues Club, Cnr Klingner & Ashmole Rds",
+    "suburb": "Kippa-Ring",
+    "area": "Northside & Bayside",
+    "categories": [
+      "family",
+      "bayside"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no booking required",
+    "time": "6:00pm – 8:00pm",
+    "includes": [
+      "Kids mini disco",
+      "Face painting and NYE craft",
+      "Glow items and colouring competition",
+      "Kids eat free at Bistro Forty20 with a main meal purchase"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Kids (supervised)",
+    "url": "https://allevents.in/redcliffe/nye-kids-superhero-disco/200031029324656",
+    "featured": false,
+    "blurb": "A free early-evening superhero disco for children at Redcliffe Leagues Club."
+  },
+  {
+    "slug": "redcliffe-leagues-masquerade-ball-nye",
+    "name": "NYE Masquerade Ball at Redcliffe Leagues",
+    "venue": "Redcliffe Leagues Club, Presidents Room & Sky Deck",
+    "suburb": "Kippa-Ring",
+    "area": "Northside & Bayside",
+    "categories": [
+      "party",
+      "dining",
+      "bayside"
+    ],
+    "price_from": 130,
+    "price_text": "Members $130 · non-members $140",
+    "time": "Doors 6:30pm · package 7:00pm – 11:00pm · until 12:30am",
+    "includes": [
+      "4-hour package of canapés, beer, wine and soft drinks",
+      "Soloist and two-piece duo",
+      "Fire twirlers and roving magician",
+      "Midnight countdown"
+    ],
+    "fireworks": "Check with venue",
+    "age": "18+",
+    "url": "https://redcliffeleagues.com.au/home/events-entertainment/new-years-eve-masquerade-ball/",
+    "featured": false,
+    "blurb": "A masquerade ball with a four-hour food and drinks package in the club's Presidents Room and Sky Deck."
+  },
+  {
+    "slug": "redcliffe-leagues-traffic-light-party-nye",
+    "name": "NYE Traffic Light Party at Redcliffe Leagues",
+    "venue": "Redcliffe Leagues Club, Legends Lounge",
+    "suburb": "Kippa-Ring",
+    "area": "Northside & Bayside",
+    "categories": [
+      "party",
+      "bayside"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry",
+    "time": "8:00pm – late",
+    "includes": [
+      "Live music from Counterfeit Hero's",
+      "Dance floor",
+      "Traffic-light dress code"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Check with venue",
+    "url": "https://redcliffeleagues.com.au/calendar/nye-traffic-light-party-%f0%9f%9a%a6/",
+    "featured": false,
+    "blurb": "A free live-music party in the Legends Lounge with a traffic-light relationship-status dress code."
+  },
+  {
+    "slug": "bollywood-under-the-stars-nye",
+    "name": "Grand NYE Bollywood Under the Stars",
+    "venue": "Queensland Maritime Museum Park, 412 Stanley St",
+    "suburb": "South Brisbane",
+    "area": "South Bank & South Brisbane",
+    "categories": [
+      "party",
+      "family",
+      "river"
+    ],
+    "price_from": 49,
+    "price_text": "Early bird $49 · final release $69 · kids (3–12) $29 · family $149.55 · under 3 free",
+    "time": "6:00pm – 12:30am",
+    "includes": [
+      "Live performances and DJs",
+      "Kids entertainment and a ride",
+      "Fully stocked bar (18+)",
+      "Food trucks (food sold separately)"
+    ],
+    "fireworks": "Fireworks listed as part of the event",
+    "age": "All ages",
+    "url": "https://allevents.in/south-brisbane/grand-nye-bollywood-under-the-stars/100002005746237991",
+    "featured": false,
+    "blurb": "An all-ages Bollywood party in the Maritime Museum grounds with DJs, performances and kids entertainment."
+  },
+  {
+    "slug": "firma-italian-nye-emporium-south-bank",
+    "name": "NYE at Firma Italian",
+    "venue": "Firma Italian, Level 1, Emporium Hotel South Bank, 267 Grey St",
+    "suburb": "South Brisbane",
+    "area": "South Bank & South Brisbane",
+    "categories": [
+      "dining",
+      "fine-dining",
+      "rooftop"
+    ],
+    "price_from": 100,
+    "price_text": "From $100pp",
+    "time": "Two seatings: early dining, or midnight celebration (5:30pm – 11:30pm listed)",
+    "includes": [
+      "Early: three-course Italian dinner and 7:45pm fireworks from the Level 21 pool deck",
+      "Midnight: five-course dinner with beverage package and midnight fireworks from Level 21 (18+)"
+    ],
+    "fireworks": "Early or midnight fireworks from the Level 21 pool deck",
+    "age": "All ages (midnight seating 18+)",
+    "url": "https://events.humanitix.com/nye-at-firma",
+    "featured": false,
+    "blurb": "Three or five-course Italian dinners at Firma with fireworks viewing from the hotel's Level 21 pool deck."
+  },
+  {
+    "slug": "belvedere-hotel-glow-party-nye",
+    "name": "BEL NYE Glow Party",
+    "venue": "The Belvedere Hotel, Cnr Woodcliffe Cres & Oxley Ave",
+    "suburb": "Woody Point",
+    "area": "Northside & Bayside",
+    "categories": [
+      "party",
+      "bayside"
+    ],
+    "price_from": null,
+    "price_text": "Check with venue",
+    "time": "Check with venue",
+    "includes": [
+      "Glow party"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/explore/thebelvederehotelqld/reservations/create/search?date=2026-12-31",
+    "featured": false,
+    "blurb": "The Belvedere Hotel at Woody Point is hosting a glow party for New Year's Eve 2026; check with the venue for details."
+  },
+  {
+    "slug": "the-wickham-no-scrubs-nye",
+    "name": "No Scrubs: NYE Party at The Wickham",
+    "venue": "The Wickham, 308 Wickham St",
+    "suburb": "Fortitude Valley",
+    "area": "Fortitude Valley & New Farm",
+    "categories": [
+      "party"
+    ],
+    "price_from": 18.9,
+    "price_text": "Early bird $18.90 to final release $30 (all releases shown as sold out)",
+    "time": "Doors 8:00pm",
+    "includes": [
+      "90s and early-2000s throwback music",
+      "Giveaways for first through the door",
+      "Best-dressed prize"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://tickets.avclive.com.au/Default.aspx?Event=249789",
+    "featured": false,
+    "blurb": "A 90s and 2000s throwback party at The Wickham; online ticket allocations were shown as exhausted."
   }
 ]
